@@ -30,3 +30,13 @@ runs/scifact-v1/*
 !runs/scifact-v1/report.json
 !runs/scifact-v1/review.json
 !runs/scifact-v1/review-notes.json
+!runs/comparison/
+runs/comparison/*
+!runs/comparison/qwen35-4b-held-out.json
+!runs/comparison/qwen35-4b-settings.json
+!runs/comparison/qwen36-36b-held-out.json
+!runs/comparison/qwen36-36b-settings.json
+!runs/comparison/luna-low-held-out.json
+!runs/comparison/luna-low-settings.json
+!runs/comparison/report.json
+!runs/comparison/pairs.csv

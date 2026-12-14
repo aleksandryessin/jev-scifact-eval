@@ -1,0 +1,23 @@
+{
+  "model": "qwen3.5:4b",
+  "revision": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "input_usd_per_million": null,
+  "output_usd_per_million": null,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen35",
+    "families": [
+      "qwen35"
+    ],
+    "parameter_size": "4.7B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 262144,
+    "embedding_length": 2560,
+    "runner": "ggml"
+  },
+  "ollama_version": "0.40.21"
+}
