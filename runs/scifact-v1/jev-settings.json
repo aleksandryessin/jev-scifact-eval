@@ -1,0 +1,6 @@
+{
+  "model": "jev-1.14.0",
+  "input_usd_per_million": 0.042,
+  "output_usd_per_million": 0,
+  "pricing_source": "https://docs.typesafe.ai/models"
+}

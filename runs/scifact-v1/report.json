@@ -1,16 +1,99 @@
 {
-  "complete": false,
+  "complete": true,
   "target_selective_accuracy": 0.9,
   "min_tune_accepted": 12,
-  "threshold": null,
-  "threshold_frozen": false,
+  "threshold": 0.66,
+  "threshold_frozen": true,
   "progress": {
-    "jev_tune": 0,
-    "jev_held_out": 0,
+    "jev_tune": 45,
+    "jev_held_out": 90,
     "baseline_held_out": 90,
     "expected_tune": 45,
     "expected_held_out": 90
   },
+  "jev_tune": {
+    "n": 45,
+    "correct": 39,
+    "accuracy": 0.8666666666666667,
+    "macro_f1": 0.8666666666666667,
+    "models": [
+      "jev-1.14.0"
+    ],
+    "confusion": {
+      "SUPPORTS": {
+        "SUPPORTS": 13,
+        "REFUTES": 0,
+        "NEI": 2,
+        "INVALID": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 0,
+        "REFUTES": 14,
+        "NEI": 1,
+        "INVALID": 0
+      },
+      "NEI": {
+        "SUPPORTS": 2,
+        "REFUTES": 1,
+        "NEI": 12,
+        "INVALID": 0
+      }
+    },
+    "invalid_format": 0,
+    "http_attempts": 45,
+    "p50_ms": 398.38391600642353,
+    "p95_ms": 461.14970900816843,
+    "cost_per_1000_usd": 0.03186866666666667,
+    "coverage": 0.9111111111111111,
+    "accepted": 41,
+    "review": 4,
+    "accepted_correct": 37,
+    "selective_accuracy": 0.9024390243902439,
+    "accepted_supports": 14,
+    "supports_precision": 0.9285714285714286
+  },
+  "jev_held_out": {
+    "n": 90,
+    "correct": 79,
+    "accuracy": 0.8777777777777778,
+    "macro_f1": 0.8767997084016766,
+    "models": [
+      "jev-1.14.0"
+    ],
+    "confusion": {
+      "SUPPORTS": {
+        "SUPPORTS": 25,
+        "REFUTES": 1,
+        "NEI": 4,
+        "INVALID": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 1,
+        "REFUTES": 29,
+        "NEI": 0,
+        "INVALID": 0
+      },
+      "NEI": {
+        "SUPPORTS": 3,
+        "REFUTES": 2,
+        "NEI": 25,
+        "INVALID": 0
+      }
+    },
+    "invalid_format": 0,
+    "http_attempts": 90,
+    "p50_ms": 406.466416985495,
+    "p95_ms": 720.2732079895213,
+    "cost_per_1000_usd": 0.03173986666666667,
+    "coverage": 0.9333333333333333,
+    "accepted": 84,
+    "review": 6,
+    "accepted_correct": 76,
+    "selective_accuracy": 0.9047619047619048,
+    "accepted_supports": 28,
+    "supports_precision": 0.8571428571428571
+  },
+  "held_out_target_met": true,
   "baseline_held_out": {
     "n": 90,
     "correct": 81,
@@ -44,6 +127,12 @@
     "p50_ms": 1469.659562993911,
     "p95_ms": 4728.758542012656,
     "cost_per_1000_usd": null
+  },
+  "jev_settings": {
+    "model": "jev-1.14.0",
+    "input_usd_per_million": 0.042,
+    "output_usd_per_million": 0,
+    "pricing_source": "https://docs.typesafe.ai/models"
   },
   "baseline_settings": {
     "model": "gemma4:12b",

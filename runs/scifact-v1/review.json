@@ -1,0 +1,38 @@
+[
+  {
+    "claim_id": 507,
+    "doc_id": 30774694,
+    "pred": "NEI",
+    "p": 0.64
+  },
+  {
+    "claim_id": 770,
+    "doc_id": 15476777,
+    "pred": "REFUTES",
+    "p": 0.39
+  },
+  {
+    "claim_id": 236,
+    "doc_id": 4388470,
+    "pred": "NEI",
+    "p": 0.57
+  },
+  {
+    "claim_id": 597,
+    "doc_id": 12779444,
+    "pred": "NEI",
+    "p": 0.51
+  },
+  {
+    "claim_id": 279,
+    "doc_id": 14376683,
+    "pred": "SUPPORTS",
+    "p": 0.47
+  },
+  {
+    "claim_id": 847,
+    "doc_id": 16787954,
+    "pred": "REFUTES",
+    "p": 0.43
+  }
+]
