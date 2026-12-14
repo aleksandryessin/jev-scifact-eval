@@ -1,0 +1,23 @@
+{
+  "model": "gemma4:12b",
+  "revision": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "input_usd_per_million": null,
+  "output_usd_per_million": null,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "gemma4",
+    "families": [
+      "gemma4"
+    ],
+    "parameter_size": "11.9B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 262144,
+    "embedding_length": 3840,
+    "runner": "ggml"
+  },
+  "ollama_version": "0.40.21"
+}

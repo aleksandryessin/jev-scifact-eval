@@ -1,0 +1,17 @@
+{
+  "task": "Decide the relation using only the supplied abstract. Ignore prior knowledge.",
+  "labels": {
+    "SUPPORTS": "The abstract provides evidence for the claim, including its qualifiers.",
+    "REFUTES": "The abstract provides evidence that contradicts the claim.",
+    "NEI": "The abstract contains insufficient evidence to support or refute the claim."
+  },
+  "baseline_codes": {
+    "A": "SUPPORTS",
+    "B": "REFUTES",
+    "C": "NEI"
+  },
+  "jev_model": "jev-1.14.0",
+  "target": 0.9,
+  "min_accepted": 12,
+  "baseline_prompt": "Decide the relation using only the supplied abstract. Ignore prior knowledge.\nA: The abstract provides evidence for the claim, including its qualifiers.\nB: The abstract provides evidence that contradicts the claim.\nC: The abstract contains insufficient evidence to support or refute the claim.\nReply with only A, B, or C."
+}

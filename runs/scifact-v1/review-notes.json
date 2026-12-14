@@ -1,0 +1,7 @@
+{
+  "baseline:100:4381486": "The abstract explicitly states that all HSCs segregate their chromosomes randomly. Gemma returned REFUTES for a claim that repeats that finding.",
+  "baseline:1221:19736671": "The evidence distinguishes shared mutations from non-shared mutations with different signatures. Gemma accepted a broad claim of similarity. The reference label is REFUTES.",
+  "baseline:514:16256507": "The claim specifies a vitamin D level above 75 nmol/L. The study grouped participants at different cutoffs. Gemma returned SUPPORTS, while the reference is NEI.",
+  "baseline:597:12779444": "The annotated passage describes falling mortality. The claim refers to incidence. Gemma returned NEI. The difference between the two outcomes makes the SUPPORTS label worth reviewing.",
+  "baseline:385:9767444": "The abstract describes epigenetic drugs changing the tumor immune microenvironment in mice. It has no evidence entry for this claim, which yields NEI under this protocol. Gemma predicted SUPPORTS. This pair may reflect an annotation gap."
+}
