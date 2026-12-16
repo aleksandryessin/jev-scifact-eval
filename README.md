@@ -2,7 +2,7 @@
 
 Five models classified the same **90 claim–abstract pairs** from [SciFact](https://github.com/allenai/scifact). Each saw the claim and one full abstract. The question was whether the abstract supports the claim, contradicts it, or provides insufficient evidence (`NEI`). Retrieval and answer generation were outside the pilot.
 
-**Jev decided 84 of 90 cases automatically.** Of those, 76 matched the reference (90.5%). For a system that publishes a citation whenever Jev confirms it, a different number matters. Only **24 of its 28 automatic confirmations** matched the reference (85.7%).
+**Jev, TypeSafe's System One model, handled 84 of 90 checks automatically.** Of those, 76 matched the reference (90.5%). For a system that publishes a citation whenever Jev confirms it, a different number matters. Only **24 of its 28 automatic confirmations** matched the reference (85.7%).
 
 [All 90 predictions side by side](runs/comparison/pairs.csv) · [Five-model results](runs/comparison/report.json) · [Prompts and labels](runs/scifact-v1/protocol.json)
 
